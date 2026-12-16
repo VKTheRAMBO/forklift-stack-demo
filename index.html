@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#1b2433">
+  <title>Forklift Stack: a kids' STEM mini-game (demo)</title>
+  <meta name="description" content="A tablet- and kiosk-friendly HTML5 mini-game for kids: drive a forklift, sort crates by color and learn that heavy boxes go at the bottom.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="game" role="img" aria-label="Forklift Stack game. Tap a crate, then tap a shelf to stack it."></canvas>
+
+  <div id="staff" hidden>
+    <div class="card" role="dialog" aria-labelledby="staffTitle">
+      <h2 id="staffTitle">Staff settings</h2>
+      <button id="sSound" type="button">Sound: on</button>
+      <button id="sReset" type="button">Reset stars</button>
+      <p id="sInfo"></p>
+      <button id="sClose" type="button" class="primary">Close</button>
+    </div>
+  </div>
+
+  <noscript>This game needs JavaScript turned on.</noscript>
+  <script src="js/game.js"></script>
+</body>
+</html>

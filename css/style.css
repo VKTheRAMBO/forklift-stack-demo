@@ -1,0 +1,46 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #1b2433;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+canvas {
+  display: block;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+#staff {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 16, 28, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#staff[hidden] { display: none; }
+#staff .card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 24px 28px;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+#staff h2 { margin: 0 0 4px; font-size: 22px; color: #1b2433; }
+#staff p { margin: 0; color: #5c677d; font-size: 14px; }
+#staff button {
+  font: inherit;
+  font-size: 18px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 2px solid #d0d7e2;
+  background: #f4f6fa;
+  cursor: pointer;
+}
+#staff button.primary { background: #ffb703; border-color: #e09f00; font-weight: 700; }
